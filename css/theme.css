@@ -1,0 +1,139 @@
+/* =========================================
+   Базовая тема для презентации
+   ========================================= */
+
+.reveal {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1a237e;            /* Тёмно-синий основной текст */
+  font-size: 24px;           /* Компактный размер шрифта */
+}
+
+/* =========================================
+   Заголовки
+   ========================================= */
+
+.reveal h1, 
+.reveal h2, 
+.reveal h3, 
+.reveal h4 {
+  color: #0d47a1;            /* Синие заголовки */
+  text-transform: none;
+  text-align: center;
+}
+
+.reveal h1 {
+  font-size: 1.8em;          
+  margin-bottom: 25px;
+}
+
+.reveal h2 {
+  font-size: 1.4em;
+}
+
+/* =========================================
+   Основной текст и списки
+   ========================================= */
+
+.reveal section p {
+  text-align: left;
+}
+
+.reveal section ul, 
+.reveal section ol {
+  display: block;
+  width: 85%;                
+  margin: 0 auto;            
+  padding-left: 30px;        
+  text-align: left;
+}
+
+.reveal section li {
+  margin-bottom: 10px;       
+  line-height: 1.3;
+}
+
+/* =========================================
+   Настройки для первого слайда (Титульник)
+   ========================================= */
+
+/* Прячем служебный заголовок H1, чтобы он не выводился на экран */
+.reveal .slides > section:first-child h1 {
+  display: none;
+}
+
+.reveal .slides > section:first-child h2 {
+  font-size: 2.5em;          
+  margin-bottom: 30px;
+}
+
+.reveal .slides > section:first-child p {
+  font-size: 1.2em; 
+  margin: 15px 0;
+  text-align: center;        
+}
+
+/* =========================================
+   Дополнительно
+   ========================================= */
+
+.reveal pre {
+  width: 100%;
+  font-size: 0.55em;
+}
+/* Ограничиваем размер картинок */
+.reveal section img {
+  max-width: 70%;
+  max-height: 500px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  display: block;
+  margin: 20px auto 0;
+}
+/* Стили для блока с кодом */
+.reveal pre {
+  display: block;
+  width: 95%;
+  max-height: 450px; 
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #f4f4f4;
+  border-left: 5px solid #0d47a1;
+  border-radius: 5px;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.5em; 
+  color: #333;
+  overflow-y: auto;
+  overflow-x: auto;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.reveal pre code {
+  white-space: pre; 
+  word-wrap: normal;
+  display: block;
+}
+/* Ограничиваем размер картинок, чтобы они влезали на слайд */
+.reveal section img {
+  max-width: 100%;
+  max-height: 350px; /* Максимальная высота картинки */
+  width: auto;
+  height: auto;
+  object-fit: contain; /* Сохраняет пропорции */
+  margin: 10px auto;
+  display: block;
+}
+/* Стили для слайда с программой */
+.iframe-container {
+  width: 85%;
+  height: 480px; /* Уменьшили высоту */
+  margin: 0 auto;
+  overflow: hidden;
+  border: 2px solid #0d47a1;
+  border-radius: 10px;
+}
+
+.iframe-container iframe {
+  width: 100%;
+  height: 100%;
+}
